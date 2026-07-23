@@ -13,8 +13,8 @@ services:
           name: sistema-db
           property: connectionString
 
-  - type: postgresql
-    name: sistema-db
+databases:
+  - name: sistema-db
     plan: free
     databaseName: sistema_db
     user: aldrin
